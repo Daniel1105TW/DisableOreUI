@@ -1,5 +1,11 @@
 # Changelog
 
+## [26.60.2] - 2026-12-13
+
+### Fixed
+- Synced `lip.toml` version with release tag (`v26.60.2`) so `lip` / LeviLauncher can resolve and download the release asset.
+- Placed `CHANGELOG.md`, `LICENSE`, and `README.md` inside `DisableOreUI/` in the release archive.
+
 ## [1.0.0] - 2026-12-07
 
 ### Added
